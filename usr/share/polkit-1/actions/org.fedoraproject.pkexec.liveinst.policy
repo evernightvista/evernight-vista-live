@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC
+ "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>长夜月玩Fedora</vendor>
+  <vendor_url>https://space.bilibili.com/515586861</vendor_url>
+
+  <action id="org.fedoraproject.pkexec.liveinst">
+    <description>Run the live installer</description>
+    <message>Authentication is required to run the installer</message>
+    <message xml:lang="zh_CN">运行Evernight Vista 安装程序需要验证身份</message>
+    <icon_name>org.fedoraproject.AnacondaInstaller</icon_name>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/bin/liveinst</annotate>
+    <annotate key="org.freedesktop.policykit.exec.allow_gui">true</annotate>
+  </action>
+
+</policyconfig>
